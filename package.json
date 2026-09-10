@@ -1,0 +1,65 @@
+{
+  "name": "gift-trend-discovery",
+  "version": "0.1.0",
+  "description": "A privacy-conscious, evidence-based toolkit for gift trend discovery.",
+  "license": "MIT",
+  "private": false,
+  "author": "Justin Lin",
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "gifts",
+    "trends",
+    "evidence",
+    "privacy",
+    "human-in-the-loop"
+  ],
+  "bin": {
+    "gift-trend-discovery": "bin/cli.cjs"
+  },
+  "files": [
+    "dist/",
+    "bin/",
+    "prompts/",
+    "docs/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "example": "node scripts/synthetic-example.cjs",
+    "cli": "node bin/cli.cjs",
+    "prepack": "npm run build",
+    "manual:add": "node bin/cli.cjs manual:add",
+    "manual:import": "node bin/cli.cjs manual:import",
+    "manual:list": "node bin/cli.cjs manual:list",
+    "manual:review": "node bin/cli.cjs manual:review",
+    "manual:export": "node bin/cli.cjs manual:export",
+    "manual:prompts": "node bin/cli.cjs manual:prompts",
+    "manual:cycle": "node bin/cli.cjs manual:cycle",
+    "run": "node bin/cli.cjs run",
+    "scheduled": "node bin/cli.cjs scheduled",
+    "check-sources": "node bin/cli.cjs check-sources",
+    "report": "node bin/cli.cjs report",
+    "schedule:status": "node bin/cli.cjs schedule:status",
+    "schedule:enable": "node bin/cli.cjs schedule:enable",
+    "schedule:disable": "node bin/cli.cjs schedule:disable"
+  },
+  "dependencies": {
+    "htmlparser2": "10.0.0"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3",
+    "@types/node": "22.15.30"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Justin2524/gift-trend-discovery.git"
+  }
+}

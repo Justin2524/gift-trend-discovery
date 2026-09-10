@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "synthetic": true,
+  "gifts": [
+    {
+      "id": "demo-headphones",
+      "family": "headphones",
+      "name": "Fictional listening gift",
+      "nameZh": "示例耳机礼物",
+      "aliases": [],
+      "category": "demo",
+      "interests": [
+        "tag-interest-music"
+      ],
+      "purposes": [
+        "tag-purpose-practical-support"
+      ],
+      "minPrice": 100,
+      "maxPrice": 200
+    },
+    {
+      "id": "demo-keyboard",
+      "family": "keyboard",
+      "name": "Fictional typing gift",
+      "nameZh": "示例键盘礼物",
+      "aliases": [],
+      "category": "demo",
+      "interests": [
+        "tag-interest-tech-gadgets"
+      ],
+      "purposes": [
+        "tag-purpose-practical-support"
+      ],
+      "minPrice": 100,
+      "maxPrice": 200
+    }
+  ]
+}

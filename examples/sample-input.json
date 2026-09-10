@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "gift-trend-discovery.manual-intelligence.v1",
+  "synthetic": true,
+  "evidence": [
+    {
+      "sourceLabel": "SYNTHETIC controlled fixture",
+      "observedAt": "2026-09-08",
+      "region": "CN",
+      "trendDirection": "rising",
+      "claimType": "trend",
+      "provider": "taobao-ai",
+      "sourceType": "platformAI",
+      "queryTemplateId": "general.v1",
+      "rawGiftLabel": "collectible cards"
+    },
+    {
+      "sourceLabel": "SYNTHETIC controlled fixture",
+      "observedAt": "2026-09-08",
+      "region": "CN",
+      "trendDirection": "rising",
+      "claimType": "trend",
+      "provider": "taobao-ai",
+      "sourceType": "platformAI",
+      "queryTemplateId": "emerging-gifts.v1",
+      "rawGiftLabel": "trading cards"
+    },
+    {
+      "sourceLabel": "SYNTHETIC controlled fixture",
+      "observedAt": "2026-09-08",
+      "region": "CN",
+      "trendDirection": "rising",
+      "claimType": "trend",
+      "provider": "xiaohongshu-ai",
+      "sourceType": "platformAI",
+      "queryTemplateId": "general.v1",
+      "rawGiftLabel": "trading cards"
+    },
+    {
+      "sourceLabel": "SYNTHETIC controlled fixture",
+      "observedAt": "2026-09-08",
+      "region": "CN",
+      "trendDirection": "rising",
+      "claimType": "ranking",
+      "provider": "public-ranking-manual",
+      "sourceType": "publicRanking",
+      "rawGiftLabel": "收藏卡牌",
+      "sourceUrl": "https://rankings.example.org/september",
+      "publisher": "Synthetic Institution",
+      "publishedAt": "2026-09-08",
+      "sourceBasis": "officialSalesRanking",
+      "rank": 1
+    },
+    {
+      "sourceLabel": "SYNTHETIC controlled fixture",
+      "observedAt": "2026-09-08",
+      "region": "CN",
+      "trendDirection": "rising",
+      "claimType": "trend",
+      "provider": "taobao-ai",
+      "sourceType": "platformAI",
+      "queryTemplateId": "mid-budget.v1",
+      "rawGiftLabel": "AirPods Pro"
+    },
+    {
+      "sourceLabel": "SYNTHETIC controlled fixture",
+      "observedAt": "2026-09-08",
+      "region": "CN",
+      "trendDirection": "rising",
+      "claimType": "trend",
+      "provider": "xiaohongshu-ai",
+      "sourceType": "platformAI",
+      "queryTemplateId": "mid-budget.v1",
+      "rawGiftLabel": "Sony noise cancelling headphones"
+    },
+    {
+      "sourceLabel": "SYNTHETIC controlled fixture",
+      "observedAt": "2026-09-08",
+      "region": "CN",
+      "trendDirection": "rising",
+      "claimType": "ranking",
+      "provider": "public-ranking-manual",
+      "sourceType": "publicRanking",
+      "rawGiftLabel": "AirPods Pro",
+      "sourceUrl": "https://rankings.example.org/september",
+      "publisher": "Synthetic Institution",
+      "publishedAt": "2026-09-08",
+      "sourceBasis": "officialSalesRanking",
+      "rank": 2
+    },
+    {
+      "sourceLabel": "SYNTHETIC controlled fixture",
+      "observedAt": "2026-09-08",
+      "region": "CN",
+      "trendDirection": "rising",
+      "claimType": "ranking",
+      "provider": "public-ranking-manual",
+      "sourceType": "publicRanking",
+      "rawGiftLabel": "Bose QC Ultra",
+      "sourceUrl": "https://rankings.example.org/september",
+      "publisher": "Synthetic Institution",
+      "publishedAt": "2026-09-08",
+      "sourceBasis": "officialSalesRanking",
+      "rank": 2
+    },
+    {
+      "sourceLabel": "SYNTHETIC controlled fixture",
+      "observedAt": "2026-09-08",
+      "region": "CN",
+      "trendDirection": "rising",
+      "claimType": "ranking",
+      "provider": "public-ranking-manual",
+      "sourceType": "publicRanking",
+      "rawGiftLabel": "Sony WH-1000XM6",
+      "sourceUrl": "https://rankings.example.org/september",
+      "publisher": "Synthetic Institution",
+      "publishedAt": "2026-09-08",
+      "sourceBasis": "officialSalesRanking",
+      "rank": 2
+    },
+    {
+      "sourceLabel": "SYNTHETIC controlled fixture",
+      "observedAt": "2026-09-08",
+      "region": "CN",
+      "trendDirection": "rising",
+      "claimType": "communitySignal",
+      "provider": "tieba-manual",
+      "sourceType": "communityDiscussion",
+      "rawGiftLabel": "magnetic switch keyboard",
+      "sourceUrl": "https://tieba.baidu.com/p/12345"
+    }
+  ]
+}

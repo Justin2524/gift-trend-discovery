@@ -1,0 +1,34 @@
+{
+  "synthetic": true,
+  "notice": "This example does not represent real-world platform trend data.",
+  "inputs": 10,
+  "evidenceCount": 7,
+  "rejectedDuplicates": 3,
+  "existingCatalogMatches": 2,
+  "newCatalogCandidates": 1,
+  "candidates": [
+    {
+      "id": "collectible_cards",
+      "status": "catalogCandidate",
+      "catalogMatch": "newCandidate",
+      "independentSources": 3,
+      "confidence": 75
+    },
+    {
+      "id": "mechanical_keyboard",
+      "status": "discovered",
+      "catalogMatch": "existing",
+      "independentSources": 1,
+      "confidence": 29
+    },
+    {
+      "id": "noise_cancelling_headphones",
+      "status": "validated",
+      "catalogMatch": "existing",
+      "independentSources": 3,
+      "confidence": 75
+    }
+  ],
+  "networkRequests": 0,
+  "automatedClockUpdated": false
+}

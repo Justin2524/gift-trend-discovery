@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+*.log
+.DS_Store
+/workspace/
+/reviews/
+/exports/
+/manual/
+*.tgz
